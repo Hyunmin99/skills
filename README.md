@@ -49,6 +49,23 @@ npx skills@latest add Hyunmin99/skills
 빌드 명령, 로컬 서버 띄우는 법, 테스트 함정처럼 제품 레포마다 다른 내용은 공개하지 않고 `local/<레포>.md`에 둡니다
 (`.gitignore` 대상). `design-implement`가 있으면 읽습니다. 형식은 [`REPO-NOTES.example.md`](skills/design-implement/REPO-NOTES.example.md)를 보세요.
 
+## Output style
+
+스킬과 함께 쓰는 한국어 output style [`fluent-korean`](output-styles/fluent-korean.md)입니다. 에이전트가 의미가 분명한 한국어 문장을 쓰도록 규칙과 예시를 정해 둡니다.
+Claude Code에서 쓰려면 파일을 `~/.claude/output-styles/`에 복사한 뒤 `/output-style`에서 고릅니다.
+
+```bash
+mkdir -p ~/.claude/output-styles && cp output-styles/*.md ~/.claude/output-styles/
+```
+
+| 파일 | 차이 |
+|---|---|
+| `fluent-korean.md` | Claude Code의 코딩 지침을 유지합니다. 코드 작업에 씁니다 |
+| `fluent-korean-not-coding.md` | 코딩 지침을 빼고 글쓰기에만 씁니다 |
+
+[snflkd/fluent-korean](https://github.com/snflkd/fluent-korean)(MIT)을 가져와 준수 규칙 목록, 용어와 표현 절 등을 덧붙였습니다.
+원본 라이선스는 [`output-styles/LICENSE`](output-styles/LICENSE)에 있습니다.
+
 ## License
 
 MIT
